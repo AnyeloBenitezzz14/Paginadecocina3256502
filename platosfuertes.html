@@ -147,8 +147,7 @@
       © 2025 Todos los derechos reservados
     </div>
   </footer>
-
-     <div id="ordenar" class="modal">
+  <div id="ordenar" class="modal">
   <div class="modal-content">
     <a href="#" class="close">&times;</a>
     <h2>Haz tu pedido</h2>
@@ -163,20 +162,37 @@
       <select id="producto" name="producto" required>
         <option value="">-- Selecciona --</option>
         <option value="Bandeja">Bandeja paisa</option>
-        <option value="ceviche">Ceviche</option>
-        <option value="Pescado">Pescado al grill con arroz y ensalada</option>
+        <option value="Pescado">Pescado al grill y ensalada</option>
+        <option value="Ceviche">Ceviche peruano</option>
       </select>
+
+       <label for="cantidad">Cantidad de platos</label>
+      <input type="number" id="cantidad" name="cantidad" min="1" value="1" required>
+
 
       <label for="producto">Selecciona tu Bebida</label>
       <select id="producto" name="producto" required>
         <option value="">-- Selecciona --</option>
         <option value="Postobon">Productos postobon</option>
         <option value="Jugos">Jugos naturales</option>
-        <option value="Liimonadas">Limonadas</option>
+        <option value="Limonadas">Limonadas</option>
       </select>
 
-      <label for="cantidad">Cantidad</label>
+      <label for="cantidad">Cantidad de bebidas</label>
       <input type="number" id="cantidad" name="cantidad" min="1" value="1" required>
+
+       <label for="producto">Selecciona tu mesa</label>
+      <select id="producto" name="producto" required>
+        <option value="">-- Selecciona --</option>
+        <option value="Hamburguesa">Mesa 1</option>
+        <option value="Paella">Mesa 2</option>
+        <option value="Ramen">Mesa 3</option>
+      </select>
+
+      <button type="submit" class="btn-gourmet">Confirmar pedido</button>
+    </form>
+  </div>
+</div>
 
   </body>
 </html>

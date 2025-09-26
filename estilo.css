@@ -250,12 +250,13 @@ article h2 {
   padding: 20px;
   width: 90%;
   max-width: 500px;
+  max-height: 70vh;   /* alto máximo relativo a la pantalla */
+  overflow-y: auto;   /* activa scroll vertical */
   border-radius: 10px;
   box-shadow: 0 4px 20px rgba(0,0,0,0.5);
   text-align: left;
   animation: fadeIn 0.4s ease;
 }
-
 
 .close {
   float: right;
