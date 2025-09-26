@@ -1,0 +1,308 @@
+*{
+  padding: 0%;
+  margin: 0%;
+  max-width: 100%;
+}
+body{ font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   font-weight: 300;
+}
+
+
+.presentacion {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 50px;
+  padding-left: 80px;
+  background: #ecf0f1;
+  margin-block: 5%;
+}
+
+.logo{
+  width: 100px;
+  height: 100px;
+  position: absolute;  
+  left: 30px;          
+  top: 40px;
+}
+
+.presentacion-img img {
+  width: 350px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.presentacion-texto {
+  max-width: 600px;
+}
+
+.presentacion-texto h2 {
+  color: #ff8b3e;
+  margin-bottom: 15px;
+}
+
+.presentacion-texto p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #070707;
+}
+
+.menu h1{
+  font-size: 20px;
+}
+
+
+header {
+  display: flex;               
+  justify-content: center;     
+  align-items: center;          
+  padding: 15px 30px;
+  background-color: #ff8b3e;       
+  color: white;
+  position: relative;  
+  height: 150px;         
+  }
+
+
+nav ul {
+   list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+nav ul li{
+    display: inline-block;
+    transition: 0.4s;
+    padding: 18px 20px;
+   
+}
+nav ul li  :hover{
+  background-color: 2c3e50;
+  border-radius: 8px;
+  
+}
+nav ul li a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 20px;
+    }
+    
+.galeria {
+  padding: 30px;
+  text-align: center;
+  margin-block:5% ;
+  
+}
+
+.galeria h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #000000;
+}
+.Container-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.tarjeta {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+  width: 350px;
+  position: relative;
+  left: 12%;
+  margin-top: 30px;
+  
+}
+
+
+.tarjeta :hover{
+ transform: scale(1.05);
+}
+.tarjeta img{
+  width:100%;
+  height: 250px;
+  object-fit: cover;
+}
+.tarjeta h3{
+  margin: 15px 0;
+  color: #e67e22;
+}
+.tarjeta p{
+  padding: 0 15px 20px;
+  color: #070707;
+}
+
+
+article {
+    padding: 30px;
+    background-color: #ecf0f1;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-block: 5%;
+    padding-left:85px;
+}
+
+article h2 {
+    border-bottom: solid 2px #080808;
+    color: #ff8b3e;
+    margin-bottom: 15px;
+}
+
+/* articulo para el footer */
+
+ footer {
+      background: #0f0f0f;
+      color: white;
+      padding: 20px 30px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-footer {
+      height: 50px;
+      width: 90px;
+    }
+
+    .social-section {
+      flex: 1;
+      text-align: center;
+    }
+
+   
+    .social-section h3 {
+      margin: 10px 0;
+      font-size: 18px;
+      color: #e67e22;
+    }
+
+    
+    .social a {
+      color: white;
+      margin: 0 10px;
+      font-size: 22px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .social a:hover {
+      color: #e67e22;
+    }
+
+    
+    .footer-bottom {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+      margin-left: 80px;
+      color: #aaa;
+    }
+
+    .btn-gourmet {
+  background-color: #ff6b35;  
+  color: #fff;                
+  border: none;             
+  padding: 10px 20px;        
+  border-radius: 6px;         
+  font-size: 16px;            
+  font-weight: bold;         
+  cursor: pointer;            
+  transition: background 0.3s ease;
+  margin-block: 10px;
+    }
+
+
+.btn-gourmet a {
+  color: white;
+  text-decoration: none;
+}
+
+.btn-gourmet:hover {
+  background: #14833b;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.8);
+}
+
+.modal:target {
+  display: block;
+}
+
+.modal-content {
+  background: #f9f9f9;
+  color: #333;
+  margin: 5% auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  text-align: left;
+  animation: fadeIn 0.4s ease;
+}
+
+
+.close {
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #333;
+}
+
+.close:hover {
+  color: #1db954;
+}
+
+/* --- Formulario --- */
+.form-pedido {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-pedido label {
+  font-weight: bold;
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+}
+
+.form-pedido input,
+.form-pedido select {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.form-pedido input:focus,
+.form-pedido select:focus {
+  border-color: #1db954;
+  box-shadow: 0 0 5px rgba(29,185,84,0.4);
+}
+
+.form-pedido button {
+  align-self: center;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}    

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurante cielito lindo</title>
+    <link rel="stylesheet" href="estilo-platos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </head>
+  <body>
+
+    <header>
+      <nav class="menu">
+        <ul>
+          <img src="imagenes/Logorest.png" class="logo">
+          <li><a href="index.html"><h1>Inicio</h1> </a></li>
+          <li><a href="platosfuertes.html"><h1>Platos fuertes</h1> </a></li>
+          <li><a href="platosespeciales.html"><h1>Platos especiales</h1></a></li>
+          <li><a href="postres.html"><h1>Postres</h1></a></li>
+        </ul>
+      </nav>
+    </header>
+     
+    <h1>¡Deliciosos postres para acompañar tus mejores momentos!</h1>
+    <br>
+     <section class="cards">
+    
+    <div class="card">
+      <div class="media">
+        <img src="imagenes/gelato.jpg"alt="Gelato">
+      </div>
+      <div class="descripcion">
+        <h2>Gelato italiano:</h2>
+        <br>
+         <p>Suave, denso y auténtico, con un sabor intenso que se derrite lentamente en la boca.</p>
+         <br>
+         <p>$15.000 COP</p>
+         <br>
+         <button class="btn-gourmet"><a href="#ordenar">Ordenar</a></button>
+      </div>
+    </div>
+
+    
+    <div class="card">
+      <div class="media">
+        <img src="imagenes/tarta.jpg" alt="opera">
+      </div>
+      <div class="descripcion">
+        <h2>Tarta opera:</h2>
+        <br>
+        <p>Capas elegantes de café, almendra y chocolate que conquistan con su refinada intensidad.</p>
+        <br>
+        <p>$20.000 COP</p>
+        <br>
+           <button class="btn-gourmet"><a href="#ordenar">Ordenar</a></button>
+      </div>
+    </div>
+
+    
+    <div class="card">
+      <div class="media">
+        <img src="imagenes/maracuya.jpg" alt="Mousse">
+      </div>
+      <div class="descripcion">
+       <h2>Mousse de maracuya:</h2>
+        <br>
+        <p>Ligero, fresco y exótico, con la acidez tropical que despierta los sentidos.</p>
+        <br>
+        <p>$15.000 COP</p>
+        <br>
+         <button class="btn-gourmet"><a href="#ordenar">Ordenar</a></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="cards">
+    
+    <div class="card">
+      <div class="media">
+        <img src="imagenes/aborrajado.jpg"alt="aborrajado">
+      </div>
+      <div class="descripcion">
+        <h2>Aborrajao:</h2>
+        <br>
+         <p>Plátano maduro frito y bañado en queso fundido, un bocado irresistible de sabor colombiano.</p>
+         <br>
+         <p>$20.000 COP</p>
+         <br>
+               <button class="btn-gourmet"><a href="#ordenar">Ordenar</a></button>
+      </div>
+    </div>
+
+    
+    <div class="card">
+      <div class="media">
+        <img src="imagenes/tatin.jpg" alt="tatin">
+      </div>
+      <div class="descripcion">
+        <h2>tarta tatin</h2>
+        <br>
+        <p>Manzanas caramelizadas sobre hojaldre dorado, un equilibrio perfecto entre dulzura y crocancia.</p>
+        <br>
+        <p>$25.000 COP</p>
+        <br>
+           <button class="btn-gourmet"><a href="#ordenar">Ordenar</a></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="imagenes/arroz con leche.jpg" alt="Arroz">
+      </div>
+      <div class="descripcion">
+       <h2>Arroz con leche:</h2>
+        <br>
+        <p>Cremoso, dulce y perfumado con canela, un abrazo cálido en cada cucharada.</p>
+        <br>
+        <p>$30.000 COP</p>
+        <br>
+              <button class="btn-gourmet"><a href="#ordenar">Ordenar</a></button>
+      </div>
+    </div>
+  </section>
+  
+
+    <footer>
+    <div class="footer-top">
+      
+      <div class="logo-footer">
+        <img src="imagenes/Logorest.png" alt="logo-footer">
+      </div>
+
+      <div class="social-section">
+        <h3>Nuestras redes sociales</h3>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="footer-bottom">
+      © 2025 Todos los derechos reservados
+    </div>
+  </footer>
+
+  <div id="ordenar" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close">&times;</a>
+    <h2>Haz tu pedido</h2>
+    <form action="#" method="post" class="form-pedido">
+      <label for="nombre">Nombre completo</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="telefono">Teléfono</label>
+      <input type="tel" id="telefono" name="telefono" required>
+
+      <label for="producto">Selecciona tu pedido</label>
+      <select id="producto" name="producto" required>
+        <option value="">-- Selecciona --</option>
+        <option value="Gelato">Gelato italiano</option>
+        <option value="Tarta opera">Tarta opera</option>
+        <option value="mousse">Mousse de maracuya</option>
+        <option value="aborrajado">Aborrajado</option>
+        <option value="Arroz">Arroz con leche</option>
+        <option value="Tatin">Tarta Tatin</option>
+      </select>
+
+      <label for="cantidad">Cantidad</label>
+      <input type="number" id="cantidad" name="cantidad" min="1" value="1" required>
+
+      <button type="submit" class="btn-gourmet">Confirmar pedido</button>
+    </form>
+  </div>
+
+  </body>
+</html>

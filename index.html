@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurante cielito lindo</title>
+    <link rel="stylesheet" href="estilo.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </head>
+  <body>
+
+    <header>
+      <nav class="menu">
+        <ul>
+          <img src="imagenes/Logorest.png" class="logo">
+          <li><a href="index.html"><h1>Inicio</h1> </a></li>
+          <li><a href="platosfuertes.html"><h1>Platos fuertes</h1> </a></li>
+          <li><a href="platosespeciales.html"><h1>Platos especiales</h1></a></li>
+          <li><a href="postres.html"><h1>Postres</h1></a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="galeria">
+        <h2>¡Del cielo a tu plato en un bocado!</h2>
+    <div class="Container-tarjetas">
+        <div class="tarjeta"> 
+            <img src="imagenes/ravioles.jpg" alt="plato1">
+             <h3>Ravioles de carne</h3>
+            <p>Delicados bolsillos de pasta rellenos de queso, carne o espinaca, bañados en salsas cremosas o de tomate. Un clásico italiano que combina tradición, suavidad y sabor en cada bocado.</p>
+            <br>
+            <p>$30.000</p>
+             
+         <button class="btn-gourmet"><a href="#ordenar">Ordenar</a></button>
+         </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/Cheesecake.jpg" alt="plato2">
+      <h3>Cheesecake de chocolate</h3>
+      <p>Una base crujiente de galleta, coronada con suave crema de queso fusionada con chocolate. Cremoso, elegante y tentador, es el postre perfecto para los amantes del dulce.</p>
+      <br>
+      <p>$20.000 COP</p>
+         <button class="btn-gourmet"><a href="#ordenar">Ordenar</a></button>
+    </div>
+
+      <div class="tarjeta">
+        <img src="imagenes/cazuela de frijoles.jpg" alt="plato3">
+        <h3>Cazuela de frijoles</h3>
+        <p>Frijoles cremosos cocinados lentamente con plátano, chicharrón, aguacate y arroz. Un plato casero, abundante y lleno de sabor que reconforta el alma.</p>
+        <br>
+        <p>$30.000 COP</p>
+        <button class="btn-gourmet"><a href="#ordenar">Ordenar</a></button>
+      </div>
+    </div>
+        </div>
+    </section>
+
+    
+  <section class="presentacion">
+  <div class="presentacion-img">
+    <img src="imagenes/Imagen elcielo.jpg" alt="Del cielo a tu plato en un bocado">
+  </div>
+
+  <div class="presentacion-texto">
+    <h2>Del cielo a tu plato en un bocado</h2>
+    <p>"Cielito Lindo es un restaurante colombiano donde los sabores de nuestra tierra se encuentran con lo mejor de la gastronomía internacional. Disfruta de platos típicos, recetas extranjeras y una deliciosa selección de postres en un ambiente acogedor que te hará sentir como en casa.”</p>
+  </div>
+</section>
+    
+<section class="presentacion">
+  <div class="presentacion-img">
+    <img src="imagenes/familia.png" alt="Del cielo a tu plato en un bocado">
+  </div>
+  
+  <div class="presentacion-texto">
+      <h2>Un poco de nosotros</h2>
+      <p>Empezamos este proyecto hace 17 años, un 14 de noviembre del 2007, en un pequeño local ubicado en Manrique San Pablo comuna 1, con el tiempo fuimos avanzando y abriendo nuevas sedes gracias a ustedes, ahora nos hemos encargado de crear una identidad la cual genere que toda persona que se siente en  nuestra mesa se sienta como en casa.</p>
+  </div>
+</section>
+
+
+    <section>
+        <article>
+          <div class="art-cont">
+            <h2>¿Donde estamos ubicados?</h2>
+            <p>Estamos ubicados en Cra. 51 #18, Guayabal, Medellín</p>
+            <br>
+            <p>Horarios: De lunes a domingo de 8:30 AM a 5:30PM </p>
+          </div>
+        </article>
+    </section>
+
+  
+  <footer>
+    <div class="footer-top">
+      
+      <div class="logo-footer">
+        <img src="imagenes/Logorest.png" alt="logo-footer">
+      </div>
+
+      <div class="social-section">
+        <h3>Nuestras redes sociales</h3>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="footer-bottom">
+      © 2025 Todos los derechos reservados
+    </div>
+  </footer>
+
+
+  <div id="ordenar" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close">&times;</a>
+    <h2>Haz tu pedido</h2>
+    <form action="#" method="post" class="form-pedido">
+      <label for="nombre">Nombre completo</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="telefono">Teléfono</label>
+      <input type="tel" id="telefono" name="telefono" required>
+
+      <label for="producto">Selecciona tu pedido</label>
+      <select id="producto" name="producto" required>
+        <option value="">-- Selecciona --</option>
+        <option value="ravioles">Ravioles de carne</option>
+        <option value="cheesecake">Cheesecake de chocolate</option>
+        <option value="cazuela">Cazuela de frijoles</option>
+      </select>
+
+      <label for="cantidad">Cantidad</label>
+      <input type="number" id="cantidad" name="cantidad" min="1" value="1" required>
+
+      <button type="submit" class="btn-gourmet">Confirmar pedido</button>
+    </form>
+  </div>
+</div>
+
+  </body>
+</html>

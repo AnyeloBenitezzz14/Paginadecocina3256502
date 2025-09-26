@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurante cielito lindo</title>
+    <link rel="stylesheet" href="estilo-platos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </head>
+  <body>
+
+     <header>
+      <nav class="menu">
+        <ul>
+          <img src="imagenes/Logorest.png" class="logo">
+          <li><a href="index.html"><h1>Inicio</h1> </a></li>
+          <li><a href="platosfuertes.html"><h1>Platos fuertes</h1> </a></li>
+          <li><a href="platosespeciales.html"><h1>Platos especiales</h1></a></li>
+          <li><a href="postres.html"><h1>Postres</h1></a></li>
+        </ul>
+      </nav>
+    </header>
+     
+    <h1>Descubre nuestra seleccion especial</h1>
+    <br>
+    <p class="subtitulo">Esta seleccion solo esta disponible cada fin de semana y puede variar nuestro menu</p>
+    <br>
+     <section class="cards">
+    <!-- Card 1 -->
+    <div class="card">
+      <div class="media">
+        <img src="imagenes/hamburguesa.jpg"alt="Hamburguesa">
+      </div>
+      <div class="descripcion">
+        <h2>Hamburguesa americana clásica:</h2>
+        <br>
+         <p>Carne jugosa a la parrilla, cubierta con queso derretido, lechuga crujiente, tomate fresco y pan suave con semillas. Un bocado irresistible que combina sencillez y sabor en su máxima expresión.</p>
+         <br>
+         <p>$25.000 COP</p>
+         <br>
+        <button class="btn-gourmet"><a href="#ordenar">Ordenar</a></button>
+      </div>
+    </div>
+
+    
+    <div class="card">
+      <div class="media">
+        <img src="imagenes/Pella.jpg" alt="Ceviche">
+      </div>
+      <div class="descripcion">
+        <h2>Paella:</h2>
+        <br>
+        <p>Arroz dorado al azafrán, mariscos frescos, pollo y verduras que se mezclan en una sinfonía de aromas mediterráneos. Un plato festivo que conquista a la vista y al paladar.</p>
+        <br>
+        <p>$35.000 COP</p>
+         <br>
+        <button class="btn-gourmet"><a href="#ordenar">Ordenar</a></button>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <div class="media">
+        <img src="imagenes/ramen.jpg" alt="Pescado al grill">
+      </div>
+      <div class="descripcion">
+       <h2>Ramen:</h2>
+        <br>
+        <p>Un caldo humeante y profundo, fideos perfectos, cerdo tierno, huevo marinado y un toque de algas. Una explosión de umami que reconforta y atrapa desde la primera cucharada.</p>
+        <br>
+        <p>$30.000 COP</p>
+         <br>
+        <button class="btn-gourmet"><a href="#ordenar">Ordenar</a></button>
+      </div>
+    </div>
+  </section>
+
+   <h1>¿Con que acompañamos la charla?</h1>
+
+      <section class="cards-h">
+
+    <div class="card-h">
+      <div class="descripcion-h">
+        <h3>Cocteles</h3>
+        <br>
+        <p>Explosiones de sabor y estilo en cada copa: frescos, intensos y sofisticados, hechos para encender la noche.</p>
+        <br>
+        <p>$7.500 COP</p>
+         <br>
+         <button class="btn"><a href="#ordenar">Ordenar</a></button>
+      </div>
+      <div class="media-h">
+        <img src="imagenes/cocteles.jpg"Postobon">
+      </div>
+    </div>
+
+    
+    <div class="card-h">
+      <div class="descripcion-h">
+        <h3>Vinos</h3>
+        <br>
+        <p>Elegantes, aromáticos y cautivadores; cada sorbo es un viaje al corazón de la tierra y sus viñedos.</p>
+        <br>
+        <p>$8.000 COP</p>
+         <br>
+          <button class="btn"><a href="#ordenar">Ordenar</a></button>
+      </div>
+      <div class="media-h">
+        <img src="imagenes/vinos.jpg" alt="Jugos">
+      </div>
+    </div>
+
+    <div class="card-h">
+      <div class="descripcion-h">
+        <h3>Mocktails</h3>
+        <br>
+        <p>Refrescantes, creativos y llenos de color; bebidas sin alcohol que seducen con su frescura y personalidad.</p>
+        <br>
+        <p>$4.000 COP</p>
+         <br>
+         <button class="btn"><a href="#ordenar">Ordenar</a></button>
+      </div>
+      <div class="media-h">
+        <img src="imagenes/mocktails.jpg" alt="limonada">
+      </div>
+    </div>
+  </section>
+
+    <footer>
+    <div class="footer-top">
+      
+      <div class="logo-footer">
+        <img src="imagenes/Logorest.png" alt="logo-footer">
+      </div>
+
+      <div class="social-section">
+        <h3>Nuestras redes sociales</h3>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="footer-bottom">
+      © 2025 Todos los derechos reservados
+    </div>
+  </footer>
+
+    <div id="ordenar" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close">&times;</a>
+    <h2>Haz tu pedido</h2>
+    <form action="#" method="post" class="form-pedido">
+      <label for="nombre">Nombre completo</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="telefono">Teléfono</label>
+      <input type="tel" id="telefono" name="telefono" required>
+
+      <label for="producto">Selecciona tu plato</label>
+      <select id="producto" name="producto" required>
+        <option value="">-- Selecciona --</option>
+        <option value="Hamburguesa">Hamburguesa americana</option>
+        <option value="Paella">Paella española</option>
+        <option value="Ramen">Ramen</option>
+      </select>
+
+      <label for="producto">Selecciona tu Bebida</label>
+      <select id="producto" name="producto" required>
+        <option value="">-- Selecciona --</option>
+        <option value="Cocteles">Cocteles</option>
+        <option value="Vinos">Vinos</option>
+        <option value="Mocktails">Mocktails</option>
+      </select>
+
+      <label for="cantidad">Cantidad</label>
+      <input type="number" id="cantidad" name="cantidad" min="1" value="1" required>
+
+      <button type="submit" class="btn-gourmet">Confirmar pedido</button>
+    </form>
+  </div>
+</div>
+
+  </body>
+</html>
